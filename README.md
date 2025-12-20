@@ -1,80 +1,32 @@
-# Academic Project Page Template
+# Modality-Dependent Memory Mechanisms in Cross-Modal Neuromorphic Computing
 
-> **Update (September 2025)**: This template has been modernized with better design, SEO, and mobile support. For the original version, see the [original-version branch](https://github.com/eliahuhorwitz/Academic-project-page-template/tree/original-version).
+Effiong Blessing, Chiung-Yi Tseng, Somshubhra Roy, Junaid Rehman, Isaac Nkrumah
 
-A clean, responsive template for academic project pages.
+This repository contains the academic project page for the paper “Modality-Dependent Memory Mechanisms in Cross-Modal Neuromorphic Computing”. The site showcases the paper PDF, figures, abstract, and references.
 
+## Overview
 
-Example project pages built using this template are:
-- https://horwitz.ai/probex
-- https://vision.huji.ac.il/probegen
-- https://horwitz.ai/mother
-- https://horwitz.ai/spectral_detuning
-- https://vision.huji.ac.il/ladeda
-- https://vision.huji.ac.il/dsire
-- https://horwitz.ai/podd
-- https://dreamix-video-editing.github.io
-- https://horwitz.ai/conffusion
-- https://horwitz.ai/3d_ads/
-- https://vision.huji.ac.il/ssrl_ad
-- https://vision.huji.ac.il/deepsim
+Memory-augmented spiking neural networks (SNNs) promise energy-efficient neuromorphic computing, yet their generalization across sensory modalities remains unexplored. We present the first comprehensive cross-modal ablation study of memory mechanisms in SNNs, evaluating Hopfield networks, Hierarchical Gated Recurrent Networks (HGRNs), and supervised contrastive learning (SCL) across visual (N-MNIST) and auditory (SHD) neuromorphic datasets.
 
+Key findings:
 
+- Modality dependence: Hopfield networks reach 97.68% on visual tasks but 76.15% on auditory tasks (−21.53 pp), showing strong modality-specific specialization.
+- Balanced performance: SCL achieves 96.72% (visual) and 82.16% (audio), narrowing the cross-modal gap.
+- Unified vs. parallel: Joint multi-modal HGRN attains 94.41% (visual) and 79.37% (audio), matching the average performance (88.78%) of parallel HGRN through single-model deployment.
+- Biological plausibility: Engram analysis shows weak cross-modal alignment (0.038) and distinctive modality-specific representations.
+- Efficiency: >97% sparsity and ~603× operation reduction vs. conventional ANNs.
 
-## Start using the template
-To start using the template click on `Use this Template`.
+## Links
 
-The template uses html for controlling the content and css for controlling the style. 
-To edit the websites contents edit the `index.html` file. It contains different HTML "building blocks", use whichever ones you need and comment out the rest.  
+- Project page: open `index.html` locally or host via GitHub Pages
+- Paper (PDF): `static/pdfs/Modality_Dependent_Memory_Mechanisms_in_Cross_Modal_Neuromorphic_Computing_2026.pdf`
+- Code repositories:
+  - Cross-Modal Neuromorphic System: https://github.com/beffiong1/cross-modal-neuromorphic-system
+  - Neuromorphic Memory SNN: https://github.com/beffiong1/Neuromorphic-memory-snn
 
-**IMPORTANT!** Make sure to replace the `favicon.ico` under `static/images/` with one of your own, otherwise your favicon is going to be a dreambooth image of me.
+## Contents
 
-## What's New
-
-- Modern, clean design with better mobile support
-- Improved SEO with proper meta tags and structured data
-- Performance improvements (lazy loading, optimized assets)
-- More Works dropdown
-- Copy button for BibTeX citations
-- Better accessibility
-
-## Components
-
-- Teaser video
-- Image carousel
-- YouTube video embedding
-- Video carousel
-- PDF poster viewer
-- BibTeX citation
-
-## Customization
-
-The HTML file has TODO comments showing what to replace:
-
-- Paper title, authors, institution, conference
-- Links (arXiv, GitHub, etc.)
-- Abstract and descriptions  
-- Videos, images, and PDFs
-- Related works in the dropdown
-- Meta tags for SEO and social sharing
-
-### Meta Tags
-The template includes meta tags for better search engine visibility and social media sharing. These appear in the `<head>` section and help with:
-- Google Scholar indexing
-- Social media previews (Twitter, Facebook, LinkedIn)
-- Search engine optimization
-
-Create a 1200x630px social preview image at `static/images/social_preview.png`.
-
-## Tips
-
-- Compress images with [TinyPNG](https://tinypng.com)
-- Use YouTube for large videos (>10MB)  
-- Replace the favicon in `static/images/`
-- Works with GitHub Pages
-
-## Acknowledgments
-Parts of this project page were adopted from the [Nerfies](https://nerfies.github.io/) page.
-
-## Website License
-<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+- Abstract section with a condensed summary
+- Image carousel with figures (cross-modal analyses, engram visualizations, confusion matrices, efficiency, and architecture)
+- Embedded PDF viewer for the full paper
+- BibTeX citation and References section
